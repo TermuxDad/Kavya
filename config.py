@@ -12,14 +12,14 @@ API_HASH = getenv("API_HASH", "26100c77cee02e5e34b2bbee58440f86")
 BOT_TOKEN = getenv("BOT_TOKEN")
 
 OWNER_ID = int(getenv("OWNER_ID", 1384525218))
-OWNER_USERNAME = getenv("OWNER_USERNAME", "@II_ROYALENTRY1128_II")
+OWNER_USERNAME = getenv("OWNER_USERNAME", "@FoxyPookie")
 BOT_USERNAME = getenv("BOT_USERNAME", "KavyaMusicBot")
-BOT_NAME = getenv("BOT_NAME", "˹ʜɪηᴧ ꭙ мᴜsɪᴄ˼ ♪")
+BOT_NAME = getenv("BOT_NAME", "𝙆𝙖𝙫𝙮𝙖 ✘ 𝙈𝙪𝙨𝙞𝙘")
 ASSUSERNAME = getenv("ASSUSERNAME", "KavyaAssistant")
 
 # ── Database & logging ─────────────────────────────────────────────────────────
 MONGO_DB_URI = getenv("MONGO_DB_URI")
-LOGGER_ID = int(getenv("LOGGER_ID", -1002922616309))
+LOGGER_ID = int(getenv("LOGGER_ID", -1003428903869))
 
 # ── Limits (durations in min/sec; sizes in bytes) ──────────────────────────────
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 99999))
@@ -49,13 +49,13 @@ HEROKU_APP_NAME = getenv("HEROKU_APP_NAME")
 HEROKU_API_KEY = getenv("HEROKU_API_KEY")
 
 # ── Git / updates ──────────────────────────────────────────────────────────────
-UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/Yewsdhi/QUEENUPDETRICH35")
+UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/TermuxDad/KavyaBot")
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv("GIT_TOKEN")  # needed if repo is private
 
 # ── Support links ──────────────────────────────────────────────────────────────
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/ll_ROYAL_ABOUT_ll")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/hot_dpz_stor")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "FoxryHQ")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "FoxryChat")
 
 # ── Assistant auto-leave ───────────────────────────────────────────────────────
 AUTO_LEAVING_ASSISTANT = False
