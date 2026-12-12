@@ -54,8 +54,8 @@ UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
 GIT_TOKEN = getenv("GIT_TOKEN")  # needed if repo is private
 
 # ── Support links ──────────────────────────────────────────────────────────────
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "FoxryHQ")
-SUPPORT_CHAT = getenv("SUPPORT_CHAT", "FoxryChat")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/FoxryHQ")
+SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/FoxryChat")
 
 # ── Assistant auto-leave ───────────────────────────────────────────────────────
 AUTO_LEAVING_ASSISTANT = False
